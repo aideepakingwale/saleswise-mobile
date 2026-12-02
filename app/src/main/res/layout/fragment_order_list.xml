@@ -1,0 +1,282 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context="com.logicowise.gstrestobillwise.Fragments.CartListFragment"
+    android:background="@android:color/black">
+
+    <!-- TODO: Update blank fragment layout -->
+    <!--<TextView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:text="cart list fragment"
+        android:gravity="center"/>-->
+
+    <!-- <LinearLayout
+         android:id="@+id/custnamelayout"
+         android:layout_width="match_parent"
+         android:layout_height="wrap_content"
+         android:background="@android:color/white"
+         android:layout_below="@+id/filterlayout">
+
+         <EditText
+             android:id="@+id/txtcustname"
+             android:layout_width="match_parent"
+             android:layout_height="wrap_content"
+             android:hint="@string/enter_customer_name"
+             android:singleLine="true"/>
+
+     </LinearLayout>-->
+
+
+    <TextView
+        android:id="@+id/txtheading"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Your Orders"
+        android:background="@android:color/white"
+        android:textStyle="bold"
+        android:textSize="14dp"
+        android:gravity="center"
+        android:padding="5dp"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="30dp"
+        android:background="@android:color/white"
+        android:weightSum="4"
+        android:showDividers="middle"
+        android:id="@+id/l3"
+        android:layout_below="@+id/txtheading">
+
+        <TextView
+            android:id="@+id/productname_row1_value"
+            android:layout_height="match_parent"
+            android:layout_width="0dp"
+            android:layout_margin="0.5dp"
+            android:background="@android:color/white"
+            android:gravity="left"
+            android:layout_weight="1.6"
+            android:padding="5dp"
+            android:text="@string/products"
+            android:textStyle="bold"
+            android:textColor="@android:color/black" />
+
+        <TextView
+            android:id="@+id/productmrp_row1_value"
+            android:layout_height="match_parent"
+            android:layout_width="0dp"
+            android:layout_margin="0.5dp"
+            android:background="@android:color/white"
+            android:gravity="right|center"
+            android:layout_weight="0.8"
+            android:padding="5dp"
+            android:text="@string/mrp"
+            android:textStyle="bold"
+            android:textColor="@android:color/black" />
+
+        <TextView
+            android:id="@+id/prod_val_row1_value"
+            android:layout_height="match_parent"
+            android:layout_width="0dp"
+            android:layout_margin="0.5dp"
+            android:background="@android:color/white"
+            android:gravity="center|right"
+            android:padding="5dp"
+            android:text="@string/qty"
+            android:textColor="@android:color/black"
+            android:layout_weight="0.8"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:id="@+id/prod_unit_row1_value"
+            android:layout_height="match_parent"
+            android:layout_width="0dp"
+            android:layout_margin="0.5dp"
+            android:background="@android:color/white"
+            android:gravity="center|right"
+            android:padding="5dp"
+            android:text="@string/qty_unit"
+            android:textColor="@android:color/black"
+            android:layout_weight="0.8"
+            android:textStyle="bold"/>
+
+        <!-- <TextView
+             android:id="@+id/prod_dis_row1_value"
+             android:layout_height="match_parent"
+             android:layout_width="0dp"
+             android:layout_margin="0.5dp"
+             android:background="@android:color/white"
+             android:gravity="center"
+             android:padding="5dp"
+             android:text="@string/dis"
+             android:textColor="@android:color/black"
+             android:textStyle="bold"
+             android:layout_weight="0.7" />-->
+
+        <!--<TextView
+            android:id="@+id/total_val"
+            android:layout_height="match_parent"
+            android:layout_width="0dp"
+            android:layout_margin="0.5dp"
+            android:background="@android:color/white"
+            android:gravity="right|center"
+            android:padding="5dp"
+            android:text="@string/total"
+            android:textColor="@android:color/black"
+            android:layout_weight="0.9"
+            android:textStyle="bold"/>-->
+
+    </LinearLayout>
+
+    <!--<TableLayout
+        android:id="@+id/tbltaxlayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_marginTop="0.5dp"
+        android:visibility="visible">
+
+        <TableRow
+            android:id="@+id/trtotallayout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:weightSum="2"
+            android:visibility="gone">
+
+            <TextView
+                android:id="@+id/txttrtotal"
+                android:layout_height="match_parent"
+                android:layout_width="wrap_content"
+                android:background="@android:color/white"
+                android:gravity="left|center"
+                android:padding="5dp"
+                android:text="@string/total"
+                android:textColor="@android:color/black"
+                android:layout_weight="1"/>
+
+            <TextView
+                android:id="@+id/txttotal"
+                android:layout_height="match_parent"
+                android:layout_width="wrap_content"
+                android:background="@android:color/white"
+                android:gravity="right|center"
+                android:padding="5dp"
+                android:text="@string/total"
+                android:textColor="@android:color/black"
+                android:textStyle="bold"
+                android:layout_weight="1"/>
+
+        </TableRow>
+
+        <TableRow
+            android:id="@+id/trservicechargelayout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:weightSum="2"
+            android:visibility="gone">
+
+            <TextView
+                android:id="@+id/txttrservicecharge"
+                android:layout_height="match_parent"
+                android:layout_width="wrap_content"
+                android:background="@android:color/white"
+                android:gravity="left|center"
+                android:padding="5dp"
+                android:text="Service Charge"
+                android:textColor="@android:color/black"
+                android:layout_weight="1" />
+
+            <TextView
+                android:id="@+id/txtservicecharge"
+                android:layout_height="match_parent"
+                android:layout_width="wrap_content"
+                android:background="@android:color/white"
+                android:gravity="right|center"
+                android:padding="5dp"
+                android:text="Service Charge"
+                android:textColor="@android:color/black"
+                android:textStyle="bold"
+                android:layout_weight="1" />
+
+        </TableRow>
+
+        <TableRow
+            android:id="@+id/trcgstlayout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:weightSum="2"
+            android:visibility="gone">
+
+            <TextView
+                android:id="@+id/txttrcgsttotal"
+                android:layout_height="match_parent"
+                android:layout_width="wrap_content"
+                android:background="@android:color/white"
+                android:gravity="left|center"
+                android:padding="5dp"
+                android:text="CGST"
+                android:textColor="@android:color/black"
+                android:layout_weight="1" />
+
+            <TextView
+                android:id="@+id/txtcgsttotal"
+                android:layout_height="match_parent"
+                android:layout_width="wrap_content"
+                android:background="@android:color/white"
+                android:gravity="right|center"
+                android:padding="5dp"
+                android:text="CGST"
+                android:textStyle="bold"
+                android:textColor="@android:color/black"
+                android:layout_weight="1" />
+
+        </TableRow>
+
+        <TableRow
+            android:id="@+id/trsgstlayout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:weightSum="2"
+            android:visibility="gone">
+
+
+            <TextView
+                android:id="@+id/txttrsgsttotal"
+                android:layout_height="match_parent"
+                android:layout_width="wrap_content"
+                android:background="@android:color/white"
+                android:gravity="left|center"
+                android:padding="5dp"
+                android:text="SGST"
+                android:textColor="@android:color/black"
+                android:layout_weight="1" />
+
+            <TextView
+                android:id="@+id/txtsgsttotal"
+                android:layout_height="match_parent"
+                android:layout_width="wrap_content"
+                android:background="@android:color/white"
+                android:gravity="right|center"
+                android:padding="5dp"
+                android:text="SGST"
+                android:textColor="@android:color/black"
+                android:textStyle="bold"
+                android:layout_weight="1" />
+
+        </TableRow>
+
+    </TableLayout>-->
+
+    <ListView
+        android:layout_below="@+id/l3"
+        android:id="@+id/product_cart_listview"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_margin="0.2dp"
+        android:background="@android:color/white">
+
+    </ListView>
+
+</RelativeLayout>
+

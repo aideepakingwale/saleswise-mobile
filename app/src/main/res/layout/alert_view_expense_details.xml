@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:layout_gravity="center">
+
+    <TextView
+        android:id="@+id/txtheading"
+        android:layout_height="wrap_content"
+        android:layout_width="match_parent"
+        android:layout_margin="0.5dp"
+        android:padding="5dp"
+        android:maxLines="1"
+        android:textColor="@android:color/black"
+        android:text="Expense Rejected Reason"
+        android:textSize="18dp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:background="@android:color/white"/>
+
+    <ScrollView
+        android:id="@+id/scrollView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:fillViewport="true"
+        android:layout_below="@+id/txtheading"
+        android:visibility="visible"
+        android:layout_above="@+id/l1">
+
+        <TextView
+            android:id="@+id/txtRejectedReason"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@android:color/white"
+            android:padding="5dp"
+            android:layout_margin="5dp"
+            android:gravity="center"/>
+
+    </ScrollView>
+
+    <ImageView
+        android:id="@+id/imgViewAttchment"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/txtheading"
+        android:layout_above="@+id/l1"
+        android:padding="5dp"
+        android:layout_margin="5dp"
+        android:visibility="gone"/>
+
+    <LinearLayout
+        android:id="@+id/l1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_alignParentBottom="true"
+        android:padding="5dp">
+
+        <Button
+            android:id="@+id/btnCancel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:background="@android:color/holo_blue_dark"
+            android:padding="15dp"
+            android:text="Cancel"
+            android:textColor="@color/white" />
+
+    </LinearLayout>
+
+</RelativeLayout>

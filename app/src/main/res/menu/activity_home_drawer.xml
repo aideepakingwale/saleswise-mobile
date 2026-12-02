@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:showIn="navigation_view">
+
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_home"
+            android:title=""
+            android:icon="@drawable/ic_home_black_24dp"/>
+        <item
+            android:id="@+id/nav_record_activity"
+            android:title=""
+            android:icon="@drawable/ic_my_location_black_24dp"/>
+
+        <item
+            android:id="@+id/nav_profile"
+            android:title=""
+            android:icon="@drawable/ic_person_outline_black_24dp"/>
+         <item
+             android:id="@+id/nav_my_orders"
+             android:title=""
+             android:icon="@drawable/ic_event_note_black_24dp"/>
+
+          <item
+              android:id="@+id/nav_my_routes"
+              android:icon="@drawable/ic_directions_run_black_24dp"
+              android:title="Tools" />
+
+        <item
+            android:id="@+id/nav_about_company"
+            android:icon="@drawable/ic_info_outline_black_24dp"
+            android:title="Tools" />
+
+        <item
+            android:id="@+id/nav_about_lwsaleswise"
+            android:icon="@drawable/ic_about_lwsaleswise_black_24dp"
+            android:title="Tools" />
+    </group>
+
+        <item
+            android:id="@+id/nav_logout"
+            android:title=""
+            android:icon="@drawable/ic_exit_to_app_black_24dp"/>
+
+</menu>

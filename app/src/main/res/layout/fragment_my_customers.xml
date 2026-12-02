@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".admin_activities.my_customers.MyCustomersFragment">
+
+    <AutoCompleteTextView
+        android:id="@+id/searchCustomers"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/search_by_cust_name"
+        android:textColor="@color/text_color_primary"
+        android:singleLine="true"
+        android:focusable="true"
+        android:focusableInTouchMode="true"/>
+
+    <android.support.v7.widget.RecyclerView
+        android:id="@+id/recyclerView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scrollbars="none"
+        android:layout_weight="1"
+        android:layout_below="@+id/searchCustomers"/>
+
+    <TextView
+        android:id="@+id/noCustomersFound"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/no_customer_found"
+        android:layout_gravity="center"
+        android:gravity="center_horizontal"
+        android:textSize="20sp"
+        android:visibility="gone"
+        android:layout_below="@+id/searchCustomers"/>
+
+
+</RelativeLayout>

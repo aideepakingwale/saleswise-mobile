@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:padding="5dp"
+    tools:context=".admin_activities.salesman_invoices.AddPaymentActivity">
+
+    <TextView
+        android:id="@+id/heading"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Add Expenses Details"
+        android:textSize="16dp"
+        android:gravity="center"
+        android:textColor="@color/colorPrimary"/>
+
+    <LinearLayout
+        android:id="@+id/dateLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:weightSum="2"
+        android:baselineAligned="false"
+        android:layout_below="@+id/heading"
+        android:layout_marginBottom="5dp">
+
+        <TextView
+            android:id="@+id/txtCurrDate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Date"
+            android:maxLines="1"
+            android:singleLine="true"
+            android:editable="false"/>
+
+        <!--<android.support.design.widget.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_weight="1">
+
+            <EditText
+                android:id="@+id/txtCurrDate"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Date"
+                android:maxLines="1"
+                android:singleLine="true"
+                android:editable="false"/>
+
+        </android.support.design.widget.TextInputLayout>-->
+
+    </LinearLayout>
+
+    <!--<LinearLayout
+        android:id="@+id/referenceNoLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_below="@+id/dateLayout">
+
+
+
+    </LinearLayout>-->
+
+    <LinearLayout
+        android:id="@+id/expCatsLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_below="@+id/dateLayout">
+
+        <Spinner
+            android:id="@+id/spinnerExpenseCategories"
+            style="@android:style/Widget.Spinner.DropDown"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:maxLines="1"
+            android:singleLine="true" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/amountLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_below="@+id/expCatsLayout"
+        android:background="@color/cardview_light_background">
+
+        <android.support.design.widget.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <EditText
+                android:id="@+id/txtExpensedAmount"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Amount"
+                android:maxLines="1"
+                android:singleLine="true"
+                android:inputType="numberDecimal"/>
+
+        </android.support.design.widget.TextInputLayout>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/noteLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_below="@+id/amountLayout">
+
+        <android.support.design.widget.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <EditText
+                android:id="@+id/txtNote"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Note"
+                android:lines="4"/>
+
+        </android.support.design.widget.TextInputLayout>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/btnAttachmentLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_below="@+id/noteLayout"
+        android:weightSum="1"
+        android:layout_marginTop="5dp">
+
+        <TextView
+            android:id="@+id/txtAttchedFilePath"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="filePath"
+            android:layout_weight="0.5"
+            android:layout_gravity="center"/>
+
+        <Button
+            android:id="@+id/btnAddAttachmnt"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_weight="0.5"
+            android:layout_gravity="right"
+            android:text="Add Attachment" />
+
+    </LinearLayout>
+
+
+    <LinearLayout
+        android:id="@+id/btnAddPAymentLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_alignParentBottom="true">
+
+        <Button
+            android:id="@+id/btnAddExpenses"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Add Expeses"/>
+
+    </LinearLayout>
+
+
+</RelativeLayout>

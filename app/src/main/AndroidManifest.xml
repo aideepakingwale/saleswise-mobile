@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    package="com.logicowise.lwsaleswise">
+
+    <uses-permission android:name="android.permission.BLUETOOTH" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW"/>
+
+
+    <!--
+    <uses-permission android:name="android.permission.CALL_PHONE" />
+    <uses-permission android:name="android.permission.GET_ACCOUNTS" />
+    <uses-permission android:name="android.permission.READ_PHONE_STATE" />
+    <uses-permission android:name="android.permission.CAMERA" />
+    -->
+    <application
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:allowBackup="false"
+        tools:replace="allowBackup"
+        android:supportsRtl="true"
+        android:usesCleartextTraffic="true"
+        android:networkSecurityConfig="@xml/network_security_config"
+        android:theme="@style/AppTheme"
+        tools:ignore="GoogleAppIndexingWarning">
+
+        <!-- Goolge Maps API Key -->
+        <meta-data
+            android:name="com.google.android.maps.v2.API_KEY"
+            android:value="AIzaSyBNGzEbbKqsG4w46ww23XaES2vMqumzD5s" />
+
+
+       <!-- <meta-data
+            android:name="com.google.android.geo.API_KEY"
+            android:value="AIzaSyBbgf5KeN1VHedVleX6or4qP7Wc1HIa4nA" />-->
+
+
+        <activity
+            android:name=".SplashScreen"
+            android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <service
+            android:name=".AndroidLocationServices"
+            android:exported="true"
+            android:process=":ServiceProcess"
+            android:enabled="true"/>
+
+        <service
+            android:name=".salesman_activities.record_activity.RouteLocationServices"
+            android:exported="true"
+            android:process=":ServiceProcess"
+            android:enabled="true"/>
+
+        <activity
+            android:name=".signinorup.LoginActivity"
+            android:label="@string/app_name"
+            android:screenOrientation="portrait">
+
+            <!--
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            -->
+        </activity>
+        <activity
+            android:name=".home.HomeActivity"
+            android:label="@string/title_activity_home"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppTheme.NoActionBar" />
+        <activity
+            android:name=".salesman_activities.place_orders.PlaceOrdersActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".salesman_activities.record_activity.RecordActivity"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppTheme.NoActionBar" />
+        <activity
+            android:name=".about_lwsaleswise.AboutLwSaleswiseActivity"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".about_company.AboutCompanyActivity"
+            android:label="@string/title_activity_about_company"
+            android:screenOrientation="portrait" />
+        <activity android:name=".admin_activities.my_salesmans.MyRouteActivity" />
+        <activity android:name=".admin_activities.my_salesmans.SalesmanLocationActivity" />
+        <activity android:name=".admin_activities.salesman_invoices.AddPaymentActivity" />
+        <activity android:name=".admin_activities.my_customers.ShowCustomerRouteActivity" />
+
+        <provider
+            android:name="android.support.v4.content.FileProvider"
+            android:authorities="${applicationId}.provider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/provider_paths" />
+        </provider>
+
+        <activity android:name=".salesman_activities.offline_customers.OfflineCustomersActivity" />
+        <activity android:name=".salesman_activities.offline_orders.OfflinePlaceOrderActivity" />
+
+        <!--<service
+            android:name=".salesman_activities.sync_offline_data.OfflineLocationService"
+            android:enabled="true"
+            android:exported="true"></service>-->
+    </application>
+
+</manifest>

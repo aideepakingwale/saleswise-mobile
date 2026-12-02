@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@android:color/white"
+        android:weightSum="6"
+        android:showDividers="middle"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/txtInvoiceProdName"
+            android:layout_height="match_parent"
+            android:layout_width="0dp"
+            android:layout_margin="0.5dp"
+            android:background="@android:color/white"
+            android:gravity="left"
+            android:layout_weight="1.9"
+            android:padding="5dp"
+            android:text="@string/products"
+            android:textColor="@android:color/black"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/txtInvoiceQuantity"
+            android:layout_height="match_parent"
+            android:layout_width="0dp"
+            android:layout_margin="0.5dp"
+            android:background="@android:color/white"
+            android:gravity="center|right"
+            android:padding="5dp"
+            android:text="@string/qty"
+            android:textColor="@android:color/black"
+            android:textStyle="bold"
+            android:layout_weight="0.9" />
+
+        <TextView
+            android:id="@+id/txtInvoiceMRP"
+            android:layout_height="match_parent"
+            android:layout_width="0dp"
+            android:layout_margin="0.5dp"
+            android:background="@android:color/white"
+            android:gravity="center|right"
+            android:padding="5dp"
+            android:text="@string/mrp"
+            android:textColor="@android:color/black"
+            android:textStyle="bold"
+            android:layout_weight="1.2" />
+
+        <TextView
+            android:id="@+id/txtInvoicePrice"
+            android:layout_height="match_parent"
+            android:layout_width="0dp"
+            android:layout_margin="0.5dp"
+            android:background="@android:color/white"
+            android:gravity="center|right"
+            android:padding="5dp"
+            android:text="@string/price"
+            android:textColor="@android:color/black"
+            android:textStyle="bold"
+            android:layout_weight="1" />
+
+        <!--<TextView
+            android:id="@+id/prod_dis_row1_value"
+            android:layout_height="match_parent"
+            android:layout_width="0dp"
+            android:layout_margin="0.5dp"
+            android:background="@android:color/white"
+            android:gravity="center"
+            android:padding="5dp"
+            android:text="@string/dis"
+            android:textColor="@android:color/black"
+            android:textStyle="bold"
+            android:layout_weight="0.7" />-->
+
+        <TextView
+            android:id="@+id/txtInvoiceTotal"
+            android:layout_height="match_parent"
+            android:layout_width="0dp"
+            android:layout_margin="0.5dp"
+            android:background="@android:color/white"
+            android:gravity="right|center"
+            android:padding="5dp"
+            android:text="@string/total"
+            android:textColor="@android:color/black"
+            android:textStyle="bold"
+            android:layout_weight="1"            />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@android:color/white"
+        android:weightSum="2"
+        android:showDividers="middle">
+
+        <TextView
+            android:id="@+id/txtgsttaxtype"
+            android:layout_height="match_parent"
+            android:layout_width="0dp"
+            android:layout_margin="0.5dp"
+            android:background="@android:color/white"
+            android:gravity="center"
+            android:textColor="@android:color/black"
+            android:layout_weight="1" />
+
+        <TextView
+            android:id="@+id/txtgsttaxamount"
+            android:layout_height="match_parent"
+            android:layout_width="0dp"
+            android:layout_margin="0.5dp"
+            android:paddingRight="5dp"
+            android:background="@android:color/white"
+            android:gravity="center|right"
+            android:text="10.00"
+            android:textColor="@android:color/black"
+            android:layout_weight="1" />
+
+    </LinearLayout>
+
+</LinearLayout>

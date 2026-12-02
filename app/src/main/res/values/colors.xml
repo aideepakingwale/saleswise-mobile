@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#147ed9</color>
+    <color name="colorPrimaryDark">#007eeb</color>
+    <color name="colorAccent">#428bca</color>
+    <color name="reclycer_bg">#f6ffff</color>
+    <color name="text_color_primary">#000000</color>
+    <color name="text_color_secondary">#b2000000</color>
+    <color name="white_greyish">#a0a0a0</color>
+    <color name="map_circle">#160000ff</color>
+    <color name="white">#ffffff</color>
+</resources>

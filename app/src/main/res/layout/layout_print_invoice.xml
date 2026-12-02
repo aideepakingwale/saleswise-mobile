@@ -1,0 +1,334 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <Spinner
+        android:id="@+id/pairedBTDeviceList"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@android:drawable/btn_dropdown" />
+
+    <LinearLayout
+        android:id="@+id/snapshotlayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@android:color/black"
+        android:layout_below="@+id/pairedBTDeviceList">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/l1"
+            android:background="@android:color/white"
+            android:orientation="horizontal"
+            android:layout_marginBottom="0.5dp">
+
+            <TextView
+                android:id="@+id/text"
+                android:layout_height="wrap_content"
+                android:layout_width="wrap_content"
+                android:layout_margin="0.5dp"
+                android:background="@android:color/white"
+                android:gravity="left"
+                android:layout_gravity="center"
+                android:textColor="@android:color/black"
+                android:padding="5dp"
+                android:text="@string/name"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/txtCustomerName"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_margin="0.5dp"
+                android:gravity="left"
+                android:textColor="@android:color/black"
+                android:hint="@string/customer_name"
+                android:textStyle="bold"
+                android:padding="5dp"
+                android:singleLine="true"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/l2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:background="@android:color/white"
+            android:weightSum="4"
+            android:layout_marginBottom="0.5dp">
+
+            <TextView
+                android:id="@+id/date_text"
+                android:layout_height="match_parent"
+                android:layout_width="0dp"
+                android:layout_margin="0.5dp"
+                android:background="@android:color/white"
+                android:gravity="left|center"
+                android:padding="5dp"
+                android:text="@string/date"
+                android:textColor="@android:color/black"
+                android:textStyle="bold"
+                android:layout_weight="0.6"/>
+
+            <TextView
+                android:id="@+id/txtDate"
+                android:layout_height="match_parent"
+                android:layout_width="0dp"
+                android:layout_margin="0.5dp"
+                android:background="@android:color/white"
+                android:layout_gravity="left|center"
+                android:padding="5dp"
+                android:textColor="@android:color/black"
+                android:textStyle="bold"
+                android:layout_weight="1.4" />
+
+            <TextView
+                android:id="@+id/billnumber"
+                android:layout_height="match_parent"
+                android:layout_width="0dp"
+                android:background="@android:color/white"
+                android:gravity="left|center"
+                android:padding="5dp"
+                android:text="@string/bill_no"
+                android:textColor="@android:color/black"
+                android:textStyle="bold"
+                android:layout_weight="0.6"/>
+
+            <TextView
+                android:id="@+id/txtInvoiceNumber"
+                android:layout_height="match_parent"
+                android:layout_width="0dp"
+                android:layout_margin="0.5dp"
+                android:background="@android:color/white"
+                android:padding="5dp"
+                android:gravity="left|center"
+                android:textColor="@android:color/black"
+                android:textStyle="bold"
+                android:layout_weight="1.4"          />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="30dp"
+            android:layout_marginBottom="0.5dp"
+            android:background="@android:color/white"
+            android:weightSum="6"
+            android:showDividers="middle"
+            android:id="@+id/l3"
+            android:layout_below="@+id/l2">
+
+            <TextView
+                android:id="@+id/productname_row1_value"
+                android:layout_height="match_parent"
+                android:layout_width="0dp"
+                android:layout_margin="0.5dp"
+                android:background="@android:color/white"
+                android:gravity="left"
+                android:layout_weight="1.9"
+                android:padding="5dp"
+                android:text="@string/products"
+                android:textColor="@android:color/black"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/prod_val_row1_value"
+                android:layout_height="match_parent"
+                android:layout_width="0dp"
+                android:layout_margin="0.5dp"
+                android:background="@android:color/white"
+                android:gravity="center|right"
+                android:padding="5dp"
+                android:text="@string/qty"
+                android:textColor="@android:color/black"
+                android:textStyle="bold"
+                android:layout_weight="0.9" />
+
+            <TextView
+                android:id="@+id/prod_unit_row1_value"
+                android:layout_height="match_parent"
+                android:layout_width="0dp"
+                android:layout_margin="0.5dp"
+                android:background="@android:color/white"
+                android:gravity="center|right"
+                android:padding="5dp"
+                android:text="@string/mrp"
+                android:textColor="@android:color/black"
+                android:textStyle="bold"
+                android:layout_weight="1.2" />
+
+            <TextView
+                android:id="@+id/prod_sell_row1_value"
+                android:layout_height="match_parent"
+                android:layout_width="0dp"
+                android:layout_margin="0.5dp"
+                android:background="@android:color/white"
+                android:gravity="center|right"
+                android:padding="5dp"
+                android:text="@string/price"
+                android:textColor="@android:color/black"
+                android:textStyle="bold"
+                android:layout_weight="1" />
+
+            <TextView
+                android:id="@+id/total_val"
+                android:layout_height="match_parent"
+                android:layout_width="0dp"
+                android:layout_margin="0.5dp"
+                android:background="@android:color/white"
+                android:gravity="right|center"
+                android:padding="5dp"
+                android:text="@string/total"
+                android:textColor="@android:color/black"
+                android:textStyle="bold"
+                android:layout_weight="1"            />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+
+    <ListView
+        android:layout_below="@+id/snapshotlayout"
+        android:id="@+id/invoiceProductList"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_margin="1dp"
+        android:layout_weight="1"
+        android:background="@android:color/white"
+        android:layout_above="@+id/totalLayouts">
+    </ListView>
+
+    <LinearLayout
+        android:id="@+id/totalLayouts"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="bottom"
+        android:orientation="vertical"
+        android:background="@android:color/white"
+        android:layout_above="@+id/saveandcancel">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:id="@+id/grandTotalLayout"
+            android:visibility="visible"
+            android:layout_weight="1"
+            android:layout_marginRight="1dp"
+            android:background="@android:color/black">
+
+            <TextView
+                android:id="@+id/total"
+                android:layout_height="match_parent"
+                android:layout_width="match_parent"
+                android:background="@android:color/white"
+                android:gravity="left|center"
+                android:layout_weight="1"
+                android:padding="5dp"
+                android:text="@string/grand_total"
+                android:textColor="@android:color/black"
+                android:textStyle="bold"
+                android:layout_marginBottom="0.5dp"/>
+
+
+            <TextView
+                android:id="@+id/txtGrandTotal"
+                android:layout_height="match_parent"
+                android:layout_width="match_parent"
+                android:background="@android:color/white"
+                android:gravity="right|center"
+                android:textColor="@android:color/black"
+                android:textStyle="bold"
+                android:layout_weight="1"
+                android:padding="5dp"
+                android:layout_marginBottom="0.5dp"/>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/amountInWordsLayout"
+            android:gravity="bottom"
+            android:layout_weight="1"
+            android:background="@android:color/black"
+            android:layout_marginBottom="0.5dp">
+
+            <TextView
+                android:id="@+id/txtTotalInWords"
+                android:layout_height="wrap_content"
+                android:layout_width="match_parent"
+                android:background="@android:color/white"
+                android:gravity="right|center"
+                android:text="@string/amount_in_words"
+                android:textColor="@android:color/black"
+                android:textStyle="bold"
+                android:layout_weight="1"
+                android:padding="5dp"/>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@android:color/black"
+        android:orientation="horizontal"
+        android:showDividers="middle"
+        android:layout_gravity="bottom"
+        android:id="@+id/saveandcancel"
+        android:layout_alignParentBottom="true"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentStart="true"
+        android:layout_marginTop="0.5dp">
+
+        <Button
+            android:id="@+id/btn_cancel"
+            android:layout_height="wrap_content"
+            android:layout_width="match_parent"
+            android:layout_margin="0.5dp"
+            android:layout_weight="1"
+            android:background="@android:color/white"
+            android:gravity="center"
+            android:padding="5dp"
+            android:text="@string/btn_cancel"
+            android:textColor="@android:color/black"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/btn_edit"
+            android:layout_height="wrap_content"
+            android:layout_width="match_parent"
+            android:layout_margin="0.5dp"
+            android:layout_weight="1"
+            android:background="@android:color/white"
+            android:gravity="center"
+            android:padding="5dp"
+            android:text="Edit"
+            android:textColor="@android:color/black"
+            android:textStyle="bold"
+            android:visibility="gone"/>
+
+        <Button
+            android:id="@+id/btn_PrintInvoice"
+            android:layout_height="wrap_content"
+            android:layout_width="match_parent"
+            android:layout_margin="0.5dp"
+            android:background="@android:color/white"
+            android:gravity="center"
+            android:padding="5dp"
+            android:text="@string/btn_print"
+            android:layout_weight="1"
+            android:textColor="@android:color/black"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+
+
+
+</RelativeLayout>

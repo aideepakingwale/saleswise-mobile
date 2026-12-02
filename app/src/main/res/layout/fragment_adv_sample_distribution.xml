@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".salesman_activities.adv_sample_distribution.AdvSampleDistributionFragment">
+
+    <LinearLayout
+        android:id="@+id/customerLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:visibility="gone"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Select Customer"
+            android:padding="2dp"
+            android:gravity="center|left"/>
+
+        <com.logicowise.lwsaleswise.salesman_activities.record_activity.CustomSearchableSpinner
+            android:id="@+id/selectCustomersSpinner"
+            android:layout_width="match_parent"
+            android:layout_height="40dp"
+            android:clickable="false"
+            android:gravity="center_vertical"
+            android:paddingLeft="5dp"
+            android:layout_weight="1"
+            android:popupBackground="#FFF"
+            android:maxHeight="80dp"
+            android:textSize="20sp"
+            android:padding="5dp"/>
+
+        <View
+            android:layout_width="fill_parent"
+            android:layout_height="1px"
+            android:background="@color/white_greyish" />
+
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/materialLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_below="@+id/customerLayout">
+
+        <TextView
+            android:visibility="gone"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Select Advertising Material"
+            android:padding="2dp"
+            android:gravity="center|left"/>
+
+        <com.logicowise.lwsaleswise.salesman_activities.record_activity.CustomSearchableSpinner
+            android:id="@+id/selectMaterialSpinner"
+            android:layout_width="match_parent"
+            android:layout_height="40dp"
+            android:clickable="false"
+            android:gravity="center_vertical"
+            android:paddingLeft="5dp"
+            android:layout_weight="1"
+            android:popupBackground="#FFF"
+            android:maxHeight="80dp"
+            android:textSize="20sp"
+            android:padding="5dp"
+            android:layout_marginTop="0dp"/>
+
+        <View
+            android:layout_width="fill_parent"
+            android:layout_height="1px"
+            android:background="@color/white_greyish" />
+
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/quantityLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_below="@+id/materialLayout"
+        android:layout_marginTop="10dp"
+        android:weightSum="2">
+
+        <android.support.design.widget.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_weight="1">
+
+            <EditText
+                android:id="@+id/txtMaterialQty"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Enter Issued Quantity"
+                android:inputType="numberDecimal"
+                android:maxLines="1"
+                android:singleLine="true" />
+
+        </android.support.design.widget.TextInputLayout>
+
+        <Button
+            android:id="@+id/btnAddToList"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Add"
+            android:layout_weight="1"
+            android:padding="2dp"/>
+
+    </LinearLayout>
+
+    <View
+        android:id="@+id/line1"
+        android:layout_width="fill_parent"
+        android:layout_height="1px"
+        android:background="@color/white_greyish"
+        android:layout_below="@+id/quantityLayout"/>
+
+    <LinearLayout
+        android:id="@+id/headingLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentStart="true"
+        android:layout_marginTop="10dp"
+        android:orientation="horizontal"
+        android:weightSum="2"
+        android:layout_below="@+id/line1">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1.3"
+            android:text="Material"
+            android:padding="2dp"
+            android:textColor="@color/text_color_primary"
+            android:gravity="center|left"/>
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="0.7"
+            android:text="Quantity"
+            android:padding="2dp"
+            android:textColor="@color/text_color_primary"
+            android:gravity="center|right"/>
+
+    </LinearLayout>
+
+    <View
+        android:id="@+id/line2"
+        android:layout_width="fill_parent"
+        android:layout_height="1px"
+        android:background="@color/white_greyish"
+        android:layout_below="@+id/headingLayout"/>
+
+    <LinearLayout
+        android:id="@+id/materialListLayout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:layout_below="@+id/line2"
+        android:layout_above="@+id/btn_close">
+
+        <android.support.v7.widget.RecyclerView
+            android:id="@+id/materialListView"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:visibility="visible"
+            android:layout_marginTop="5dp"/>
+
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/btnSaveMaterialsList"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Save"
+        android:layout_alignParentBottom="true"
+        style="@style/Widget.AppCompat.Button.Colored"/>
+
+
+</RelativeLayout>

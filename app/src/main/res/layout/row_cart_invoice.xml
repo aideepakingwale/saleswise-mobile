@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <android.support.v7.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        cardElevation="1dp"
+        cardUseCompatPadding="true"
+        contentPadding="5dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@android:color/white"
+            android:weightSum="4"
+            android:showDividers="middle"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/invoiceproductname"
+                android:layout_height="match_parent"
+                android:layout_width="0dp"
+                android:layout_margin="0.5dp"
+                android:background="@android:color/white"
+                android:gravity="left"
+                android:layout_weight="1.6"
+                android:padding="5dp"
+                android:text="@string/products"
+                android:textColor="@android:color/black"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/invoiceProducrMRP"
+                android:layout_height="match_parent"
+                android:layout_width="0dp"
+                android:layout_margin="0.5dp"
+                android:background="@android:color/white"
+                android:gravity="right|center"
+                android:layout_weight="0.8"
+                android:padding="5dp"
+                android:text="@string/mrp"
+                android:textColor="@android:color/black"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/invoicequantity"
+                android:layout_height="match_parent"
+                android:layout_width="0dp"
+                android:layout_margin="0.5dp"
+                android:background="@android:color/white"
+                android:gravity="center|right"
+                android:padding="5dp"
+                android:text="@string/qty"
+                android:textColor="@android:color/black"
+                android:textStyle="bold"
+                android:layout_weight="0.8" />
+
+            <TextView
+                android:id="@+id/invoiceQtyUnit"
+                android:layout_height="match_parent"
+                android:layout_width="0dp"
+                android:layout_margin="0.5dp"
+                android:background="@android:color/white"
+                android:gravity="center|right"
+                android:padding="5dp"
+                android:text="@string/qty_unit"
+                android:textColor="@android:color/black"
+                android:textStyle="bold"
+                android:layout_weight="0.8" />
+
+        </LinearLayout>
+
+    </android.support.v7.widget.CardView>
+
+
+</LinearLayout>

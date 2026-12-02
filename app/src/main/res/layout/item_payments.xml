@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+        <LinearLayout
+            android:id="@+id/headingLayout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_alignParentLeft="true"
+            android:layout_alignParentStart="true"
+            android:layout_marginTop="5dp"
+            android:orientation="horizontal"
+            android:weightSum="4">
+
+                <TextView
+                    android:id="@+id/txtPaymentsDate"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Date"
+                    android:padding="2dp"
+                    android:gravity="center|left"/>
+
+                <TextView
+                    android:id="@+id/txtPaymentsReferenceNo"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Ref No"
+                    android:padding="2dp"
+                    android:gravity="center|left"/>
+
+                <TextView
+                    android:id="@+id/txtPaidBy"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Paid By"
+                    android:padding="2dp"
+                    android:gravity="center|left"/>
+
+                <TextView
+                    android:id="@+id/txtAmount"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Amount"
+                    android:padding="2dp"
+                    android:gravity="center|right"/>
+
+        </LinearLayout>
+
+        <View
+            android:id="@+id/line"
+            android:layout_width="235dp"
+            android:layout_height="1px"
+            android:layout_centerHorizontal="true"
+            android:background="@color/white_greyish"
+            android:layout_below="@+id/headingLayout"
+            android:layout_marginTop="1dp"/>
+
+</RelativeLayout>
